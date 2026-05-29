@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>AR Sederhana</title>
+    <!-- Memuat library A-Frame -->
+    <script src="https://aframe.io/releases/1.2.0/aframe.min.js"></script>
+    <!-- Memuat library AR.js -->
+    <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+  </head>
+  <body style="margin: 0; overflow: hidden;">
+    <!-- Mulai scene AR -->
+    <a-scene embedded arjs>
+      
+      <!-- Menentukan marker. Kita menggunakan marker bawaan bernama 'hiro' -->
+      <a-marker preset="hiro">
+        <!-- Objek 3D yang akan muncul: Kubus berwarna merah -->
+        <a-box position="0 0.5 0" material="color: red;"></a-box>
+      </a-marker>
+      
+      <!-- Kamera yang akan menangkap lingkungan sekitar -->
+      <a-entity camera></a-entity>
+      
+    </a-scene>
+  </body>
+</html>
